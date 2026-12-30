@@ -4,20 +4,42 @@
 #  https://school.programmers.co.kr/learn/courses/30/lessons/42898
 # =====================================================================
 
-def solution(m, n, puddles):
-    MOD = 1_000_000_007
-    water = {(x, y) for x, y in puddles}  # 빠른 조회를 위해 집합으로 변환
+# [흐름도]
+#   [준비] 웅덩이를 집합에 저장, dp 표 생성, dp[1][1] = 1
+#      ▼
+#   ┌▶ 칸 (x, y) 를 위에서 아래, 왼쪽에서 오른쪽으로 방문
+#   │   ◇ 출발점인가?  ── 예 ─▶ 건너뜀
+#   │   ◇ 웅덩이인가?  ── 예 ─▶ 건너뜀 (0 유지)
+#   │   dp = (위 칸 + 왼쪽 칸) % MOD
+#   └──── 다음 칸
+#      ▼
+#   [답] dp[n][m]
 
-    # dp[y][x] : (x, y) 칸까지 오는 경로 수. 0행, 0열은 패딩
+def solution(m, n, puddles):
+    # 문제에서 요구한 나머지 연산의 수
+    MOD = 1_000_000_007
+    # 웅덩이인지 O(1) 로 확인하기 위한 집합
+    water = {(x, y) for x, y in puddles}
+
+    # dp[행 y][열 x]. 0행과 0열은 항상 0 인 여유 칸
     dp = [[0] * (m + 1) for _ in range(n + 1)]
+    # 출발점까지 가는 방법은 1가지
     dp[1][1] = 1
 
+    # 행(세로)을 위에서부터
     for y in range(1, n + 1):
+        # 열(가로)을 왼쪽부터
         for x in range(1, m + 1):
+            # 출발점은 이미 값을 정했다
             if (x, y) == (1, 1):
+                # 덮어쓰지 않고 넘어간다
                 continue
+            # 좌표는 (x, y) 순서로 저장했다
             if (x, y) in water:
-                continue  # 0 으로 남겨 둔다
+                # 지나갈 수 없으므로 경로 수 0
+                continue
+            # 오른쪽/아래로만 가므로 올 수 있는 곳은 위와 왼쪽뿐
             dp[y][x] = (dp[y - 1][x] + dp[y][x - 1]) % MOD
 
+    # 도착점까지의 경로 수
     return dp[n][m]

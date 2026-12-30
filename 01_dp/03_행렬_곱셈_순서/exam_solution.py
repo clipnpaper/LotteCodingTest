@@ -4,17 +4,39 @@
 #  https://www.acmicpc.net/problem/11049
 # =====================================================================
 
-def solution(matrices):
-    n = len(matrices)
-    dp = [[0] * n for _ in range(n)]  # 행렬 1개는 비용 0
+# [흐름도]
+#   [준비] n x n 표. 대각선(행렬 1개)은 비용 0
+#      ▼
+#   ┌▶ 구간 길이를 2개, 3개, ... n개 로 늘린다
+#   │  ┌▶ 시작 위치 s 를 옮긴다 (끝 e = s + 길이)
+#   │  │   ┌▶ 마지막에 자를 위치 k 를 모두 시도
+#   │  │   │   비용 = 왼쪽(s~k) + 오른쪽(k+1~e) + 두 결과를 곱하는 비용
+#   │  │   └──
+#   │  │   dp[s][e] = 가장 싼 비용
+#   │  └──
+#   └────
+#      ▼
+#   [답] dp[0][n-1] (전체 구간)
 
-    for length in range(1, n):  # 구간 길이 - 1
+def solution(matrices):
+    # 행렬의 개수
+    n = len(matrices)
+    # dp[s][e] : s번째부터 e번째 행렬까지를 하나로 곱하는 최소 연산 수
+    dp = [[0] * n for _ in range(n)]
+
+    # length 는 '끝 - 시작'. 짧은 구간을 먼저 구해야 긴 구간에서 재사용할 수 있다
+    for length in range(1, n):
+        # 이 길이의 구간이 시작할 수 있는 모든 위치
         for s in range(n - length):
+            # 구간의 마지막 행렬 번호
             e = s + length
-            # k 를 기준으로 왼쪽(s~k)과 오른쪽(k+1~e)을 나눠 곱한다
+            # 어디서 둘로 나누는 것이 가장 싼지 고른다
             dp[s][e] = min(
+                # 왼쪽 결과(행 s, 열 k)와 오른쪽 결과(행 k, 열 e)를 곱하는 비용까지 더한다
                 dp[s][k] + dp[k + 1][e] + matrices[s][0] * matrices[k][1] * matrices[e][1]
+                # k 는 왼쪽 묶음의 마지막 행렬
                 for k in range(s, e)
             )
 
+    # 0번부터 n-1번까지 전부 곱한 최소 비용
     return dp[0][n - 1]

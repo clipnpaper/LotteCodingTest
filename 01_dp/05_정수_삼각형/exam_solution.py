@@ -4,14 +4,25 @@
 #  https://school.programmers.co.kr/learn/courses/30/lessons/43105
 # =====================================================================
 
+# [흐름도]
+#   [시작] best = 맨 아래층
+#      ▼
+#   ┌▶ 한 층 위로 올라간다
+#   │   각 칸: 내 값 + max(왼쪽 아래, 오른쪽 아래) 를 best 에 덮어쓴다
+#   └──── 꼭대기까지
+#      ▼
+#   [답] best[0]
+
 def solution(triangle):
-    # best[j] : 현재 층의 j 위치에서 바닥까지 내려갈 때의 최대 합
+    # 맨 아래층에서는 '바닥까지의 최대 합' = 자기 값. 원본 보존을 위해 복사
     best = triangle[-1][:]
 
-    # 아래에서 두 번째 층부터 위로 올라간다
+    # 아래에서 두 번째 층부터 꼭대기(0층)까지 거꾸로
     for i in range(len(triangle) - 2, -1, -1):
+        # i 층에는 칸이 i+1 개 있다
         for j in range(i + 1):
-            # 두 자식 중 큰 쪽을 골라 내 값에 더한다
+            # 왼쪽부터 덮어써도 안전: best[j+1] 은 아직 아래층 값이다
             best[j] = triangle[i][j] + max(best[j], best[j + 1])
 
+    # 꼭대기에서 출발해 얻을 수 있는 최대 합
     return best[0]

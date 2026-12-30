@@ -4,8 +4,21 @@
 #  https://www.acmicpc.net/problem/2212
 # =====================================================================
 
+# [흐름도]
+#   [정렬] 센서 좌표
+#      ▼
+#   [간격] 이웃 센서 사이 거리를 정렬
+#      ▼
+#   k 개 구간 = 큰 간격 k-1 개를 끊기
+#      ▼
+#   [답] 작은 간격 (센서 수 - k) 개의 합
+
 def solution(sensors, k):
+    # 좌표순
     points = sorted(sensors)
-    gaps = sorted(b - a for a, b in zip(points, points[1:]))  # 인접 간격
-    keep = max(0, len(points) - k)  # 남기는 간격의 수
+    # 이웃 간격을 작은 순으로
+    gaps = sorted(b - a for a, b in zip(points, points[1:]))
+    # 집중국이 센서보다 많으면 0
+    keep = max(0, len(points) - k)
+    # 남는 간격의 합이 곧 수신 구간 길이의 합
     return sum(gaps[:keep])

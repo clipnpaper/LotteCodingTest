@@ -4,15 +4,33 @@
 #  https://www.acmicpc.net/problem/2805
 # =====================================================================
 
-def solution(trees, m):
-    lo, hi = 0, max(trees)  # 절단 높이의 범위
+# [흐름도]
+#   [범위] 높이 0 ~ 최고 나무
+#      ▼
+#   ┌▶ H = mid 로 자르면 얻는 길이 got
+#   │   ◇ got >= m ? ├ 예   : lo = mid+1 (더 높게)
+#   │                └ 아니오: hi = mid-1 (더 낮게)
+#   └──── lo <= hi 동안
+#      ▼
+#   [답] hi
 
+def solution(trees, m):
+    # 절단 높이의 범위
+    lo, hi = 0, max(trees)
+
+    # 범위가 남은 동안
     while lo <= hi:
+        # 시험할 높이
         mid = (lo + hi) // 2
+        # H 보다 큰 나무에서 잘려 나온 길이의 합
         got = sum(t - mid for t in trees if t > mid)
+        # 필요한 만큼 얻었다면
         if got >= m:
+            # 높이를 올려 본다
             lo = mid + 1
         else:
+            # 높이를 낮춘다
             hi = mid - 1
 
+    # 종료 시 hi 는 조건을 만족하는 가장 높은 값
     return hi
