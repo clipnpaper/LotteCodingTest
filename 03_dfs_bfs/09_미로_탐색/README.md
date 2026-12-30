@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 2178](https://www.acmicpc.net/problem/2178)
 - 분류: DFS/BFS (깊이/너비 우선 탐색)
+- 난이도: 백준 실버 1
 
 ## 문제 요약
 

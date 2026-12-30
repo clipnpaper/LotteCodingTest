@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 1541](https://www.acmicpc.net/problem/1541)
 - 분류: Greedy (그리디)
+- 난이도: 백준 실버 2
 
 ## 문제 요약
 

@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 17298](https://www.acmicpc.net/problem/17298)
 - 분류: Data Structure (스택, 큐, 해시, 힙)
+- 난이도: 백준 골드 4
 
 ## 문제 요약
 

@@ -1,30 +1,42 @@
 # =====================================================================
-#  [PGS 1844] 게임 맵 최단거리 - 빈칸 채우기 (3칸)
+#  [PGS 1844] 게임 맵 최단거리 - 빈칸 채우기 (15칸)
+#  난이도 : 프로그래머스 Lv.2
 #  https://school.programmers.co.kr/learn/courses/30/lessons/1844
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 3 3 -s
 # =====================================================================
 
-from collections import deque
+# TODO (1) : 가져올 모듈/도구 이름
+from collections import __1__
 
 
 def solution(maps):
-    n, m = len(maps), len(maps[0])
-    dist = [[0] * m for _ in range(n)]
-    dist[0][0] = 1
-    queue = deque([(0, 0)])
+    # TODO (2) : n, m 의 값
+    n, m = __2__
+    # TODO (3) : 거리 기록. '아직 모름'을 뜻하는 값에 주의
+    dist = __3__
+    # TODO (4) : dist 상태를 기록하는 한 줄
+    __4__
+    # TODO (5) : 탐색 대기열과 시작 항목
+    queue = __5__
 
-    while queue:
-        r, c = queue.popleft()
-        for dr, dc in ((-1, 0), (1, 0), (0, -1), (0, 1)):
-            nr, nc = r + dr, c + dc
-            # TODO ① : 격자 범위 검사
-            if __1__:
-                # TODO ② : 길이고 처음 방문
-                if __2__:
-                    # TODO ③ : 거리 누적
-                    dist[nr][nc] = __3__
-                    queue.append((nr, nc))
+    # TODO (6) : 언제까지 반복할까
+    while __6__:
+        # TODO (7) : r, c 의 값
+        r, c = __7__
+        # TODO (8)(9) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __8__ in __9__:
+            # TODO (10) : nr, nc 의 값
+            nr, nc = __10__
+            # TODO (11) : 격자 범위 검사
+            if __11__:
+                # TODO (12) : 길이고 처음 방문
+                if __12__:
+                    # TODO (13) : 거리 누적
+                    __13__
+                    # TODO (14) : 뒤에 추가할 것
+                    __14__
 
-    return dist[n - 1][m - 1] or -1
+    # TODO (15) : 무엇을 반환할까
+    return __15__

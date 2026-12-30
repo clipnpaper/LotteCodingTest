@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 12015](https://www.acmicpc.net/problem/12015)
 - 분류: Binary Search (이분 탐색)
+- 난이도: 백준 골드 2
 
 ## 문제 요약
 

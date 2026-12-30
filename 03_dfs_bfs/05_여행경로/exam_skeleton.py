@@ -1,32 +1,45 @@
 # =====================================================================
-#  [PGS 43164] 여행경로 - 빈칸 채우기 (4칸)
+#  [PGS 43164] 여행경로 - 빈칸 채우기 (17칸)
+#  난이도 : 프로그래머스 Lv.3
 #  https://school.programmers.co.kr/learn/courses/30/lessons/43164
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 3 5 -s
 # =====================================================================
 
 def solution(tickets):
-    # TODO ① : 사전순 우선
+    # TODO (1) : 사전순 우선
     tickets = __1__
-    used = [False] * len(tickets)
-    path = ["ICN"]
+    # TODO (2) : 사용 여부 기록
+    used = __2__
+    # TODO (3) : 지금까지의 경로
+    path = __3__
 
     def dfs():
-        # TODO ② : 공항 수는 티켓 수보다 몇 개?
-        if len(path) == __2__:
-            return True
-        for i, (start, end) in enumerate(tickets):
-            if not used[i] and start == path[-1]:
-                used[i] = True
-                path.append(end)
-                if dfs():
-                    return True
-                # TODO ③ : 티켓 반납
-                __3__
-                # TODO ④ : 경로에서 제거
-                __4__
-        return False
+        # TODO (4) : 공항 수는 티켓 수보다 몇 개?
+        if __4__:
+            # TODO (5) : 무엇을 반환할까
+            return __5__
+        # TODO (6)(7) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __6__ in __7__:
+            # TODO (8) : 어떤 조건일까
+            if __8__:
+                # TODO (9) : used 상태를 기록하는 한 줄
+                __9__
+                # TODO (10) : 뒤에 추가할 것
+                __10__
+                # TODO (11) : 어떤 조건일까
+                if __11__:
+                    # TODO (12) : 무엇을 반환할까
+                    return __12__
+                # TODO (13) : 티켓 반납
+                __13__
+                # TODO (14) : 경로에서 제거
+                __14__
+        # TODO (15) : 무엇을 반환할까
+        return __15__
 
-    dfs()
-    return path
+    # TODO (16) : 더 깊이 탐색
+    __16__
+    # TODO (17) : 무엇을 반환할까
+    return __17__

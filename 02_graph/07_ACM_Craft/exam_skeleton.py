@@ -1,35 +1,51 @@
 # =====================================================================
-#  [BOJ 1005] ACM Craft - 빈칸 채우기 (3칸)
+#  [BOJ 1005] ACM Craft - 빈칸 채우기 (20칸)
+#  난이도 : 백준 골드 3
 #  https://www.acmicpc.net/problem/1005
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 2 7 -s
 # =====================================================================
 
-from collections import deque
+# TODO (1) : 가져올 모듈/도구 이름
+from collections import __1__
 
 
 def solution(times, rules, w):
-    n = len(times)
-    graph = [[] for _ in range(n + 1)]
-    indegree = [0] * (n + 1)
-    for x, y in rules:
-        graph[x].append(y)
-        # TODO ① : 누구의 선행 조건이 늘었나
-        __1__
+    # TODO (2) : 크기
+    n = __2__
+    # TODO (3) : 간선을 담을 인접 리스트
+    graph = __3__
+    # TODO (4) : 정점별 진입 차수
+    indegree = __4__
+    # TODO (5)(6) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __5__ in __6__:
+        # TODO (7) : 뒤에 추가할 것
+        __7__
+        # TODO (8) : 누구의 선행 조건이 늘었나
+        __8__
 
-    cost = [0] + times
-    done = cost[:]
-    # TODO ② : 바로 지을 수 있는 건물
-    queue = deque(i for i in range(1, n + 1) if __2__)
+    # TODO (9) : 비용 계산
+    cost = __9__
+    # TODO (10) : done 의 값
+    done = __10__
+    # TODO (11) : 바로 지을 수 있는 건물
+    queue = __11__
 
-    while queue:
-        x = queue.popleft()
-        for y in graph[x]:
-            # TODO ③ : 가장 늦은 선행을 기다림
-            done[y] = __3__
-            indegree[y] -= 1
-            if indegree[y] == 0:
-                queue.append(y)
+    # TODO (12) : 언제까지 반복할까
+    while __12__:
+        # TODO (13) : x 의 값
+        x = __13__
+        # TODO (14)(15) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __14__ in __15__:
+            # TODO (16) : 가장 늦은 선행을 기다림
+            __16__
+            # TODO (17) : indegree 를 누적/갱신하는 한 줄
+            __17__
+            # TODO (18) : 어떤 조건일까
+            if __18__:
+                # TODO (19) : 뒤에 추가할 것
+                __19__
 
-    return done[w]
+    # TODO (20) : 무엇을 반환할까
+    return __20__

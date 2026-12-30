@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 1916](https://www.acmicpc.net/problem/1916)
 - 분류: Graph (그래프)
+- 난이도: 백준 골드 5
 
 ## 문제 요약
 

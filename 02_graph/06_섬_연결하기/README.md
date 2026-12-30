@@ -2,6 +2,7 @@
 
 - 출처: [PGS 42861](https://school.programmers.co.kr/learn/courses/30/lessons/42861)
 - 분류: Graph (그래프)
+- 난이도: 프로그래머스 Lv.3
 
 ## 문제 요약
 

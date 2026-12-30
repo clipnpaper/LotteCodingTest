@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 1654](https://www.acmicpc.net/problem/1654)
 - 분류: Binary Search (이분 탐색)
+- 난이도: 백준 실버 2
 
 ## 문제 요약
 

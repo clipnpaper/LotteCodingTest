@@ -1,35 +1,50 @@
 # =====================================================================
-#  [BOJ 1916] 최소비용 구하기 - 빈칸 채우기 (3칸)
+#  [BOJ 1916] 최소비용 구하기 - 빈칸 채우기 (19칸)
+#  난이도 : 백준 골드 5
 #  https://www.acmicpc.net/problem/1916
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 2 5 -s
 # =====================================================================
 
-import heapq
+# TODO (1) : 가져올 모듈/도구 이름
+import __1__
 
 
 def solution(n, buses, start, end):
-    graph = [[] for _ in range(n + 1)]
-    for u, v, cost in buses:
-        graph[u].append((v, cost))
+    # TODO (2) : 간선을 담을 인접 리스트
+    graph = __2__
+    # TODO (3)(4) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __3__ in __4__:
+        # TODO (5) : 뒤에 추가할 것
+        __5__
 
-    dist = [float("inf")] * (n + 1)
-    dist[start] = 0
-    heap = [(0, start)]
+    # TODO (6) : 거리 기록. '아직 모름'을 뜻하는 값에 주의
+    dist = __6__
+    # TODO (7) : dist 상태를 기록하는 한 줄
+    __7__
+    # TODO (8) : 우선순위 큐
+    heap = __8__
 
-    while heap:
-        d, now = heapq.heappop(heap)
-        # TODO ① : 목적지를 꺼냈다면 확정
-        if __1__:
-            return d
-        if d > dist[now]:
+    # TODO (9) : 언제까지 반복할까
+    while __9__:
+        # TODO (10) : d, now 의 값
+        d, now = __10__
+        # TODO (11) : 목적지를 꺼냈다면 확정
+        if __11__:
+            # TODO (12) : 무엇을 반환할까
+            return __12__
+        # TODO (13) : 어떤 조건일까
+        if __13__:
             continue
-        for nxt, cost in graph[now]:
-            # TODO ② : 더 싸게 갈 수 있는가
-            if __2__:
-                # TODO ③ : 새 비용
-                dist[nxt] = __3__
-                heapq.heappush(heap, (dist[nxt], nxt))
+        # TODO (14)(15) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __14__ in __15__:
+            # TODO (16) : 더 싸게 갈 수 있는가
+            if __16__:
+                # TODO (17) : 새 비용
+                __17__
+                # TODO (18) : 우선순위 큐에 넣기
+                __18__
 
-    return dist[end]
+    # TODO (19) : 무엇을 반환할까
+    return __19__

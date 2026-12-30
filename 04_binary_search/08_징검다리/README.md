@@ -2,6 +2,7 @@
 
 - 출처: [PGS 43236](https://school.programmers.co.kr/learn/courses/30/lessons/43236)
 - 분류: Binary Search (이분 탐색)
+- 난이도: 프로그래머스 Lv.4
 
 ## 문제 요약
 

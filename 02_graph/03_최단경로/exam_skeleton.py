@@ -1,35 +1,50 @@
 # =====================================================================
-#  [BOJ 1753] 최단경로 - 빈칸 채우기 (3칸)
+#  [BOJ 1753] 최단경로 - 빈칸 채우기 (19칸)
+#  난이도 : 백준 골드 4
 #  https://www.acmicpc.net/problem/1753
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 2 3 -s
 # =====================================================================
 
-import heapq
+# TODO (1) : 가져올 모듈/도구 이름
+import __1__
 
 
 def solution(V, edges, k):
-    graph = [[] for _ in range(V + 1)]
-    for u, v, w in edges:
-        graph[u].append((v, w))
+    # TODO (2) : 간선을 담을 인접 리스트
+    graph = __2__
+    # TODO (3)(4) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __3__ in __4__:
+        # TODO (5) : 뒤에 추가할 것
+        __5__
 
-    INF = float("inf")
-    dist = [INF] * (V + 1)
-    dist[k] = 0
-    heap = [(0, k)]
+    # TODO (6) : '도달 불가'를 뜻하는 값
+    INF = __6__
+    # TODO (7) : 거리 기록. '아직 모름'을 뜻하는 값에 주의
+    dist = __7__
+    # TODO (8) : dist 상태를 기록하는 한 줄
+    __8__
+    # TODO (9) : 우선순위 큐
+    heap = __9__
 
-    while heap:
-        # TODO ① : 가장 가까운 것 꺼내기
-        d, now = __1__
-        # TODO ② : 이미 낡은 정보라면
-        if __2__:
+    # TODO (10) : 언제까지 반복할까
+    while __10__:
+        # TODO (11) : 가장 가까운 것 꺼내기
+        d, now = __11__
+        # TODO (12) : 이미 낡은 정보라면
+        if __12__:
             continue
-        for nxt, w in graph[now]:
-            cost = d + w
-            if cost < dist[nxt]:
-                dist[nxt] = cost
-                # TODO ③ : 갱신된 정점을 다시 후보로
-                __3__
+        # TODO (13)(14) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __13__ in __14__:
+            # TODO (15) : 비용 계산
+            cost = __15__
+            # TODO (16) : 어떤 조건일까
+            if __16__:
+                # TODO (17) : dist 상태를 기록하는 한 줄
+                __17__
+                # TODO (18) : 갱신된 정점을 다시 후보로
+                __18__
 
-    return [d if d != INF else "INF" for d in dist[1:]]
+    # TODO (19) : 무엇을 반환할까
+    return __19__

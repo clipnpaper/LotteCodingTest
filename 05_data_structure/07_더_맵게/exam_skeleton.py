@@ -1,28 +1,38 @@
 # =====================================================================
-#  [PGS 42626] 더 맵게 - 빈칸 채우기 (3칸)
+#  [PGS 42626] 더 맵게 - 빈칸 채우기 (12칸)
+#  난이도 : 프로그래머스 Lv.2
 #  https://school.programmers.co.kr/learn/courses/30/lessons/42626
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 5 7 -s
 # =====================================================================
 
-import heapq
+# TODO (1) : 가져올 모듈/도구 이름
+import __1__
 
 
 def solution(scoville, K):
-    heap = list(scoville)
-    # TODO ① : 리스트를 힙으로
-    __1__
-    count = 0
+    # TODO (2) : 우선순위 큐
+    heap = __2__
+    # TODO (3) : 리스트를 힙으로
+    __3__
+    # TODO (4) : 개수를 세는 변수
+    count = __4__
 
-    # TODO ② : 가장 작은 값이 기준 미달인 동안
-    while __2__:
-        if len(heap) < 2:
-            return -1
-        first = heapq.heappop(heap)
-        second = heapq.heappop(heap)
-        # TODO ③ : 섞은 음식을 다시 넣기
-        __3__
-        count += 1
+    # TODO (5) : 가장 작은 값이 기준 미달인 동안
+    while __5__:
+        # TODO (6) : 어떤 조건일까
+        if __6__:
+            # TODO (7) : 무엇을 반환할까
+            return __7__
+        # TODO (8) : first 의 값
+        first = __8__
+        # TODO (9) : second 의 값
+        second = __9__
+        # TODO (10) : 섞은 음식을 다시 넣기
+        __10__
+        # TODO (11) : count 를 누적/갱신하는 한 줄
+        __11__
 
-    return count
+    # TODO (12) : 무엇을 반환할까
+    return __12__

@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 1931](https://www.acmicpc.net/problem/1931)
 - 분류: Greedy (그리디)
+- 난이도: 백준 골드 5
 
 ## 문제 요약
 

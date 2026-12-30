@@ -1,26 +1,35 @@
 # =====================================================================
-#  [PGS 43162] 네트워크 - 빈칸 채우기 (3칸)
+#  [PGS 43162] 네트워크 - 빈칸 채우기 (13칸)
+#  난이도 : 프로그래머스 Lv.3
 #  https://school.programmers.co.kr/learn/courses/30/lessons/43162
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 3 2 -s
 # =====================================================================
 
 def solution(n, computers):
-    visited = [False] * n
+    # TODO (1) : 방문 기록
+    visited = __1__
 
     def dfs(now):
-        visited[now] = True
-        for nxt in range(n):
-            # TODO ① : 연결되어 있고 처음 가는 곳
-            if __1__:
-                # TODO ② : 더 깊이 들어가기
-                __2__
+        # TODO (2) : visited 상태를 기록하는 한 줄
+        __2__
+        # TODO (3)(4) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __3__ in __4__:
+            # TODO (5) : 연결되어 있고 처음 가는 곳
+            if __5__:
+                # TODO (6) : 더 깊이 들어가기
+                __6__
 
-    answer = 0
-    for i in range(n):
-        # TODO ③ : 새 덩어리의 시작점
-        if __3__:
-            dfs(i)
-            answer += 1
-    return answer
+    # TODO (7) : 정답을 담을 변수
+    answer = __7__
+    # TODO (8)(9) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __8__ in __9__:
+        # TODO (10) : 새 덩어리의 시작점
+        if __10__:
+            # TODO (11) : 더 깊이 탐색
+            __11__
+            # TODO (12) : answer 를 누적/갱신하는 한 줄
+            __12__
+    # TODO (13) : 무엇을 반환할까
+    return __13__

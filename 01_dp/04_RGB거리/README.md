@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 1149](https://www.acmicpc.net/problem/1149)
 - 분류: Dynamic Programming (동적 계획법)
+- 난이도: 백준 실버 1
 
 ## 문제 요약
 

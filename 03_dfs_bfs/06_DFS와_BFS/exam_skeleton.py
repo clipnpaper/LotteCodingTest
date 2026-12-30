@@ -1,49 +1,74 @@
 # =====================================================================
-#  [BOJ 1260] DFS와 BFS - 빈칸 채우기 (4칸)
+#  [BOJ 1260] DFS와 BFS - 빈칸 채우기 (32칸)
+#  난이도 : 백준 실버 2
 #  https://www.acmicpc.net/problem/1260
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 3 6 -s
 # =====================================================================
 
-import sys
-from collections import deque
+# TODO (1) : 가져올 모듈/도구 이름
+import __1__
+# TODO (2) : 가져올 모듈/도구 이름
+from collections import __2__
 
 
 def solution(n, edges, v):
-    sys.setrecursionlimit(10000)
-    graph = [[] for _ in range(n + 1)]
-    for a, b in edges:
-        graph[a].append(b)
-        graph[b].append(a)
-    for adj in graph:
-        # TODO ① : 번호가 작은 것부터
-        __1__
+    # TODO (3) : 재귀 한도 늘리기
+    __3__
+    # TODO (4) : 간선을 담을 인접 리스트
+    graph = __4__
+    # TODO (5)(6) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __5__ in __6__:
+        # TODO (7) : 뒤에 추가할 것
+        __7__
+        # TODO (8) : 뒤에 추가할 것
+        __8__
+    # TODO (9)(10) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __9__ in __10__:
+        # TODO (11) : 번호가 작은 것부터
+        __11__
 
-    dfs_order = []
-    seen = set()
+    # TODO (12) : DFS 방문 순서
+    dfs_order = __12__
+    # TODO (13) : 방문 기록
+    seen = __13__
 
     def dfs(now):
-        seen.add(now)
-        dfs_order.append(now)
-        for nxt in graph[now]:
-            if nxt not in seen:
-                # TODO ② : 재귀
-                __2__
+        # TODO (14) : 집합에 기록
+        __14__
+        # TODO (15) : 뒤에 추가할 것
+        __15__
+        # TODO (16)(17) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __16__ in __17__:
+            # TODO (18) : 어떤 조건일까
+            if __18__:
+                # TODO (19) : 재귀
+                __19__
 
-    dfs(v)
+    # TODO (20) : 더 깊이 탐색
+    __20__
 
-    bfs_order = []
-    visited = {v}
-    queue = deque([v])
-    while queue:
-        # TODO ③ : 큐의 앞에서
-        now = __3__
-        bfs_order.append(now)
-        for nxt in graph[now]:
-            if nxt not in visited:
-                # TODO ④ : 넣기 전에 표시
-                __4__
-                queue.append(nxt)
+    # TODO (21) : BFS 방문 순서
+    bfs_order = __21__
+    # TODO (22) : 방문 기록
+    visited = __22__
+    # TODO (23) : 탐색 대기열과 시작 항목
+    queue = __23__
+    # TODO (24) : 언제까지 반복할까
+    while __24__:
+        # TODO (25) : 큐의 앞에서
+        now = __25__
+        # TODO (26) : 뒤에 추가할 것
+        __26__
+        # TODO (27)(28) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __27__ in __28__:
+            # TODO (29) : 어떤 조건일까
+            if __29__:
+                # TODO (30) : 넣기 전에 표시
+                __30__
+                # TODO (31) : 뒤에 추가할 것
+                __31__
 
-    return [dfs_order, bfs_order]
+    # TODO (32) : 무엇을 반환할까
+    return __32__

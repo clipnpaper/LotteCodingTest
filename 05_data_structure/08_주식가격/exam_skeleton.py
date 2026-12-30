@@ -1,26 +1,35 @@
 # =====================================================================
-#  [PGS 42584] 주식가격 - 빈칸 채우기 (3칸)
+#  [PGS 42584] 주식가격 - 빈칸 채우기 (11칸)
+#  난이도 : 프로그래머스 Lv.2
 #  https://school.programmers.co.kr/learn/courses/30/lessons/42584
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 5 8 -s
 # =====================================================================
 
 def solution(prices):
-    n = len(prices)
-    answer = [0] * n
-    stack = []
+    # TODO (1) : 크기
+    n = __1__
+    # TODO (2) : 정답을 담을 변수
+    answer = __2__
+    # TODO (3) : 스택
+    stack = __3__
 
-    for i, price in enumerate(prices):
-        # TODO ① : 맨 위 시점의 가격이 떨어졌는가
-        while stack and __1__:
-            j = stack.pop()
-            # TODO ② : 버틴 시간
-            answer[j] = __2__
-        # TODO ③ : 가격이 아니라 무엇을 저장?
-        __3__
+    # TODO (4) : 무엇을 순회할까
+    for i, price in __4__:
+        # TODO (5) : 맨 위 시점의 가격이 떨어졌는가
+        while __5__:
+            # TODO (6) : j 의 값
+            j = __6__
+            # TODO (7) : 버틴 시간
+            answer[j] = __7__
+        # TODO (8) : 가격이 아니라 무엇을 저장?
+        __8__
 
-    for j in stack:
-        answer[j] = n - 1 - j
+    # TODO (9) : 무엇을 순회할까
+    for j in __9__:
+        # TODO (10) : answer 의 값 갱신
+        answer[j] = __10__
 
-    return answer
+    # TODO (11) : 무엇을 반환할까
+    return __11__

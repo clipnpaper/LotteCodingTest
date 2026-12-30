@@ -2,6 +2,7 @@
 
 - 출처: [PGS 42885](https://school.programmers.co.kr/learn/courses/30/lessons/42885)
 - 분류: Greedy (그리디)
+- 난이도: 프로그래머스 Lv.2
 
 ## 문제 요약
 

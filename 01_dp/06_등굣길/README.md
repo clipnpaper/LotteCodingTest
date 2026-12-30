@@ -2,6 +2,7 @@
 
 - 출처: [PGS 42898](https://school.programmers.co.kr/learn/courses/30/lessons/42898)
 - 분류: Dynamic Programming (동적 계획법)
+- 난이도: 프로그래머스 Lv.3
 
 ## 문제 요약
 

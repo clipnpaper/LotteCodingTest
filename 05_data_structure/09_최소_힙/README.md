@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 1927](https://www.acmicpc.net/problem/1927)
 - 분류: Data Structure (스택, 큐, 해시, 힙)
+- 난이도: 백준 실버 2
 
 ## 문제 요약
 

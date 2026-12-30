@@ -1,28 +1,39 @@
 # =====================================================================
-#  [BOJ 11657] 타임머신 - 빈칸 채우기 (3칸)
+#  [BOJ 11657] 타임머신 - 빈칸 채우기 (15칸)
+#  난이도 : 백준 골드 4
 #  https://www.acmicpc.net/problem/11657
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 2 10 -s
 # =====================================================================
 
 def solution(n, edges):
-    INF = float("inf")
-    dist = [INF] * (n + 1)
-    dist[1] = 0
+    # TODO (1) : '도달 불가'를 뜻하는 값
+    INF = __1__
+    # TODO (2) : 거리 기록. '아직 모름'을 뜻하는 값에 주의
+    dist = __2__
+    # TODO (3) : dist 상태를 기록하는 한 줄
+    __3__
 
-    # TODO ① : n-1번 완화 + 사이클 검사 1번
-    for i in range(__1__):
-        updated = False
-        for a, b, c in edges:
-            # TODO ② : 도달 가능 + 더 빠름
-            if __2__:
-                dist[b] = dist[a] + c
-                updated = True
-                # TODO ③ : 마지막 반복에서도 줄어들면?
-                if __3__:
-                    return -1
-        if not updated:
+    # TODO (4)(5) : n-1번 완화 + 사이클 검사 1번 / 꺼내 담을 변수
+    for __4__ in __5__:
+        # TODO (6) : updated 의 값
+        updated = __6__
+        # TODO (7)(8) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __7__ in __8__:
+            # TODO (9) : 도달 가능 + 더 빠름
+            if __9__:
+                # TODO (10) : dist 상태를 기록하는 한 줄
+                __10__
+                # TODO (11) : updated 의 값
+                updated = __11__
+                # TODO (12) : 마지막 반복에서도 줄어들면?
+                if __12__:
+                    # TODO (13) : 무엇을 반환할까
+                    return __13__
+        # TODO (14) : 어떤 조건일까
+        if __14__:
             break
 
-    return [d if d != INF else -1 for d in dist[2:]]
+    # TODO (15) : 무엇을 반환할까
+    return __15__

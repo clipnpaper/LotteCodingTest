@@ -1,35 +1,48 @@
 # =====================================================================
-#  [PGS 12978] 배달 - 빈칸 채우기 (4칸)
+#  [PGS 12978] 배달 - 빈칸 채우기 (18칸)
+#  난이도 : 프로그래머스 Lv.2
 #  https://school.programmers.co.kr/learn/courses/30/lessons/12978
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 2 9 -s
 # =====================================================================
 
-import heapq
+# TODO (1) : 가져올 모듈/도구 이름
+import __1__
 
 
 def solution(N, road, K):
-    graph = [[] for _ in range(N + 1)]
-    for a, b, c in road:
-        graph[a].append((b, c))
-        graph[b].append((a, c))
+    # TODO (2) : 간선을 담을 인접 리스트
+    graph = __2__
+    # TODO (3)(4) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __3__ in __4__:
+        # TODO (5) : 뒤에 추가할 것
+        __5__
+        # TODO (6) : 뒤에 추가할 것
+        __6__
 
-    dist = [float("inf")] * (N + 1)
-    # TODO ① : 출발지까지의 시간
-    dist[1] = __1__
-    heap = [(0, 1)]
+    # TODO (7) : 거리 기록. '아직 모름'을 뜻하는 값에 주의
+    dist = __7__
+    # TODO (8) : 출발지까지의 시간
+    __8__
+    # TODO (9) : 우선순위 큐
+    heap = __9__
 
-    while heap:
-        d, now = heapq.heappop(heap)
-        if d > dist[now]:
+    # TODO (10) : 언제까지 반복할까
+    while __10__:
+        # TODO (11) : d, now 의 값
+        d, now = __11__
+        # TODO (12) : 어떤 조건일까
+        if __12__:
             continue
-        for nxt, c in graph[now]:
-            if d + c < dist[nxt]:
-                # TODO ② : 거리 갱신
-                __2__
-                # TODO ③ : (무엇, 무엇) 순서에 주의
-                heapq.heappush(heap, __3__)
+        # TODO (13)(14) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __13__ in __14__:
+            # TODO (15) : 어떤 조건일까
+            if __15__:
+                # TODO (16) : 거리 갱신
+                __16__
+                # TODO (17) : (무엇, 무엇) 순서에 주의
+                __17__
 
-    # TODO ④ : '이하'
-    return sum(1 for d in dist[1:] if __4__)
+    # TODO (18) : '이하'
+    return __18__

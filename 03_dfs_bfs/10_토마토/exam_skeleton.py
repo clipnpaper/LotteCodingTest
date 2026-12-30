@@ -1,30 +1,40 @@
 # =====================================================================
-#  [BOJ 7576] 토마토 - 빈칸 채우기 (4칸)
+#  [BOJ 7576] 토마토 - 빈칸 채우기 (14칸)
+#  난이도 : 백준 골드 5
 #  https://www.acmicpc.net/problem/7576
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 3 10 -s
 # =====================================================================
 
-from collections import deque
+# TODO (1) : 가져올 모듈/도구 이름
+from collections import __1__
 
 
 def solution(box):
-    n, m = len(box), len(box[0])
-    box = [row[:] for row in box]
-    # TODO ① : 출발점 조건
-    queue = deque((r, c) for r in range(n) for c in range(m) if __1__)
+    # TODO (2) : n, m 의 값
+    n, m = __2__
+    # TODO (3) : box 의 값
+    box = __3__
+    # TODO (4) : 출발점 조건
+    queue = __4__
 
-    while queue:
-        r, c = queue.popleft()
-        for nr, nc in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1)):
-            # TODO ② : 익을 수 있는 토마토
-            if 0 <= nr < n and 0 <= nc < m and __2__:
-                # TODO ③ : 값에 날짜를 누적
-                box[nr][nc] = __3__
-                queue.append((nr, nc))
+    # TODO (5) : 언제까지 반복할까
+    while __5__:
+        # TODO (6) : r, c 의 값
+        r, c = __6__
+        # TODO (7)(8) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __7__ in __8__:
+            # TODO (9) : 익을 수 있는 토마토
+            if __9__:
+                # TODO (10) : 값에 날짜를 누적
+                __10__
+                # TODO (11) : 뒤에 추가할 것
+                __11__
 
-    # TODO ④ : 끝내 안 익은 것이 있는지
-    if any(__4__ for row in box):
-        return -1
-    return max(max(row) for row in box) - 1
+    # TODO (12) : 끝내 안 익은 것이 있는지
+    if __12__:
+        # TODO (13) : 무엇을 반환할까
+        return __13__
+    # TODO (14) : 무엇을 반환할까
+    return __14__

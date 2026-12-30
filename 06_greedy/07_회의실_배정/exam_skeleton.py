@@ -1,21 +1,26 @@
 # =====================================================================
-#  [BOJ 1931] 회의실 배정 - 빈칸 채우기 (3칸)
+#  [BOJ 1931] 회의실 배정 - 빈칸 채우기 (7칸)
+#  난이도 : 백준 골드 5
 #  https://www.acmicpc.net/problem/1931
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 6 7 -s
 # =====================================================================
 
 def solution(meetings):
-    # TODO ① : 1순위, 2순위 기준
-    ordered = sorted(meetings, key=__1__)
-    count, last_end = 0, 0
+    # TODO (1) : 1순위, 2순위 기준
+    ordered = __1__
+    # TODO (2) : count, last_end 의 값
+    count, last_end = __2__
 
-    for start, end in ordered:
-        # TODO ② : 겹치지 않는 조건 (같아도 가능)
-        if __2__:
-            count += 1
-            # TODO ③ : 기준 갱신
-            __3__
+    # TODO (3) : 무엇을 순회할까
+    for start, end in __3__:
+        # TODO (4) : 겹치지 않는 조건 (같아도 가능)
+        if __4__:
+            # TODO (5) : count 를 누적/갱신하는 한 줄
+            __5__
+            # TODO (6) : 기준 갱신
+            last_end = __6__
 
-    return count
+    # TODO (7) : 무엇을 반환할까
+    return __7__

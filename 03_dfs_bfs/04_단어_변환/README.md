@@ -2,6 +2,7 @@
 
 - 출처: [PGS 43163](https://school.programmers.co.kr/learn/courses/30/lessons/43163)
 - 분류: DFS/BFS (깊이/너비 우선 탐색)
+- 난이도: 프로그래머스 Lv.3
 
 ## 문제 요약
 

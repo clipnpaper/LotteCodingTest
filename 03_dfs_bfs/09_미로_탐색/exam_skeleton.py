@@ -1,31 +1,42 @@
 # =====================================================================
-#  [BOJ 2178] 미로 탐색 - 빈칸 채우기 (4칸)
+#  [BOJ 2178] 미로 탐색 - 빈칸 채우기 (15칸)
+#  난이도 : 백준 실버 1
 #  https://www.acmicpc.net/problem/2178
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 3 9 -s
 # =====================================================================
 
-from collections import deque
+# TODO (1) : 가져올 모듈/도구 이름
+from collections import __1__
 
 
 def solution(maze):
-    n, m = len(maze), len(maze[0])
-    queue = deque([(0, 0, 1)])
-    visited = {(0, 0)}
+    # TODO (2) : n, m 의 값
+    n, m = __2__
+    # TODO (3) : 탐색 대기열과 시작 항목
+    queue = __3__
+    # TODO (4) : 방문 기록
+    visited = __4__
 
-    while queue:
-        r, c, d = queue.popleft()
-        # TODO ① : 도착 지점
-        if __1__:
-            return d
-        for nr, nc in ((r + 1, c), (r - 1, c), (r, c + 1), (r, c - 1)):
-            if 0 <= nr < n and 0 <= nc < m and (nr, nc) not in visited:
-                # TODO ② : 지나갈 수 있는 칸
-                if __2__:
-                    # TODO ③ : 중복 삽입 방지
-                    __3__
-                    # TODO ④ : 한 칸 전진
-                    queue.append((nr, nc, __4__))
+    # TODO (5) : 언제까지 반복할까
+    while __5__:
+        # TODO (6) : r, c, d 의 값
+        r, c, d = __6__
+        # TODO (7) : 도착 지점
+        if __7__:
+            # TODO (8) : 무엇을 반환할까
+            return __8__
+        # TODO (9)(10) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __9__ in __10__:
+            # TODO (11) : 어떤 조건일까
+            if __11__:
+                # TODO (12) : 지나갈 수 있는 칸
+                if __12__:
+                    # TODO (13) : 중복 삽입 방지
+                    __13__
+                    # TODO (14) : 한 칸 전진
+                    __14__
 
-    return -1
+    # TODO (15) : 무엇을 반환할까
+    return __15__

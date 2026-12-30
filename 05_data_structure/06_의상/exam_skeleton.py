@@ -1,21 +1,26 @@
 # =====================================================================
-#  [PGS 42578] 의상 - 빈칸 채우기 (3칸)
+#  [PGS 42578] 의상 - 빈칸 채우기 (7칸)
+#  난이도 : 프로그래머스 Lv.2
 #  https://school.programmers.co.kr/learn/courses/30/lessons/42578
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 5 6 -s
 # =====================================================================
 
 def solution(clothes):
-    count = {}
-    for _, kind in clothes:
-        # TODO ① : 키가 없을 때의 기본값
-        count[kind] = __1__
+    # TODO (1) : 개수를 세는 변수
+    count = __1__
+    # TODO (2) : 무엇을 순회할까
+    for _, kind in __2__:
+        # TODO (3) : 키가 없을 때의 기본값
+        count[kind] = __3__
 
-    answer = 1
-    for c in count.values():
-        # TODO ② : 안 입는 선택지 포함
-        answer *= __2__
+    # TODO (4) : 정답을 담을 변수
+    answer = __4__
+    # TODO (5) : 무엇을 순회할까
+    for c in __5__:
+        # TODO (6) : 안 입는 선택지 포함
+        __6__
 
-    # TODO ③ : 전부 안 입는 경우 제외
-    return __3__
+    # TODO (7) : 전부 안 입는 경우 제외
+    return __7__

@@ -1,33 +1,45 @@
 # =====================================================================
-#  [PGS 49189] 가장 먼 노드 - 빈칸 채우기 (4칸)
+#  [PGS 49189] 가장 먼 노드 - 빈칸 채우기 (17칸)
+#  난이도 : 프로그래머스 Lv.3
 #  https://school.programmers.co.kr/learn/courses/30/lessons/49189
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 2 1 -s
 # =====================================================================
 
-from collections import deque
+# TODO (1) : 가져올 모듈/도구 이름
+from collections import __1__
 
 
 def solution(n, edge):
-    graph = [[] for _ in range(n + 1)]
-    for a, b in edge:
-        graph[a].append(b)
-        # TODO ① : 양방향 간선입니다
-        __1__
+    # TODO (2) : 간선을 담을 인접 리스트
+    graph = __2__
+    # TODO (3)(4) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __3__ in __4__:
+        # TODO (5) : 뒤에 추가할 것
+        __5__
+        # TODO (6) : 양방향 간선입니다
+        __6__
 
-    dist = [-1] * (n + 1)
-    dist[1] = 0
-    queue = deque([1])
+    # TODO (7) : 거리 기록. '아직 모름'을 뜻하는 값에 주의
+    dist = __7__
+    # TODO (8) : dist 상태를 기록하는 한 줄
+    __8__
+    # TODO (9) : 탐색 대기열과 시작 항목
+    queue = __9__
 
-    while queue:
-        # TODO ② : 먼저 넣은 것을 먼저 꺼내기
-        now = __2__
-        for nxt in graph[now]:
-            if dist[nxt] == -1:
-                # TODO ③ : 한 칸 더 멀어짐
-                dist[nxt] = __3__
-                queue.append(nxt)
+    # TODO (10) : 언제까지 반복할까
+    while __10__:
+        # TODO (11) : 먼저 넣은 것을 먼저 꺼내기
+        now = __11__
+        # TODO (12)(13) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __12__ in __13__:
+            # TODO (14) : 어떤 조건일까
+            if __14__:
+                # TODO (15) : 한 칸 더 멀어짐
+                __15__
+                # TODO (16) : 뒤에 추가할 것
+                __16__
 
-    # TODO ④ : 최댓값이 몇 개인지
-    return __4__
+    # TODO (17) : 최댓값이 몇 개인지
+    return __17__

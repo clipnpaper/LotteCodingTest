@@ -1,29 +1,38 @@
 # =====================================================================
-#  [BOJ 1717] 집합의 표현 - 빈칸 채우기 (4칸)
+#  [BOJ 1717] 집합의 표현 - 빈칸 채우기 (13칸)
+#  난이도 : 백준 골드 5
 #  https://www.acmicpc.net/problem/1717
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 2 8 -s
 # =====================================================================
 
 def solution(n, ops):
-    parent = list(range(n + 1))
+    # TODO (1) : 각 원소의 부모(처음 상태)
+    parent = __1__
 
     def find(x):
-        # TODO ① : 대표는 자기 자신이 부모
-        while __1__:
-            # TODO ② : 부모를 조부모로 당기기
-            __2__
-            x = parent[x]
-        return x
+        # TODO (2) : 대표는 자기 자신이 부모
+        while __2__:
+            # TODO (3) : 부모를 조부모로 당기기
+            __3__
+            # TODO (4) : x 의 값
+            x = __4__
+        # TODO (5) : 무엇을 반환할까
+        return __5__
 
-    answer = []
-    for t, a, b in ops:
-        ra, rb = find(a), find(b)
-        if t == 0:
-            # TODO ③ : 대표끼리 연결
-            parent[ra] = __3__
+    # TODO (6) : 정답을 담을 변수
+    answer = __6__
+    # TODO (7)(8) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __7__ in __8__:
+        # TODO (9) : ra, rb 의 값
+        ra, rb = __9__
+        # TODO (10) : 어떤 조건일까
+        if __10__:
+            # TODO (11) : 대표끼리 연결
+            __11__
         else:
-            # TODO ④ : 같은 집합의 조건
-            answer.append("YES" if __4__ else "NO")
-    return answer
+            # TODO (12) : 같은 집합의 조건
+            __12__
+    # TODO (13) : 무엇을 반환할까
+    return __13__

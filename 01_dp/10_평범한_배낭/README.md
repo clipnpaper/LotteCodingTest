@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 12865](https://www.acmicpc.net/problem/12865)
 - 분류: Dynamic Programming (동적 계획법)
+- 난이도: 백준 골드 5
 
 ## 문제 요약
 

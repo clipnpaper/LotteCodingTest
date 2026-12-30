@@ -1,29 +1,40 @@
 # =====================================================================
-#  [PGS 49191] 순위 - 빈칸 채우기 (4칸)
+#  [PGS 49191] 순위 - 빈칸 채우기 (19칸)
+#  난이도 : 프로그래머스 Lv.3
 #  https://school.programmers.co.kr/learn/courses/30/lessons/49191
-#  빈칸 : __1__ 은 TODO ① 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
+#  빈칸 : __1__ 은 TODO (1) 입니다. 앞뒤 밑줄까지 지우고 답을 적으세요.
 #  빈칸이 아닌 코드는 그대로 두세요.
 #  채점 : python check.py 2 2 -s
 # =====================================================================
 
 def solution(n, results):
-    win = [[False] * n for _ in range(n)]
-    for a, b in results:
-        win[a - 1][b - 1] = True
+    # TODO (1) : 승패 관계 표
+    win = __1__
+    # TODO (2)(3) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __2__ in __3__:
+        # TODO (4) : win 상태를 기록하는 한 줄
+        __4__
 
-    # TODO ① : 플로이드에서 제일 바깥에 오는 것
-    for __1__ in range(n):
-        for i in range(n):
-            for j in range(n):
-                # TODO ② : i 가 k 를, k 가 j 를
-                if __2__:
-                    win[i][j] = True
+    # TODO (5)(6) : 플로이드에서 제일 바깥에 오는 것 / 꺼내 담을 변수
+    for __5__ in __6__:
+        # TODO (7)(8) : 꺼내 담을 변수 / 무엇을 순회할까
+        for __7__ in __8__:
+            # TODO (9)(10) : 꺼내 담을 변수 / 무엇을 순회할까
+            for __9__ in __10__:
+                # TODO (11) : i 가 k 를, k 가 j 를
+                if __11__:
+                    # TODO (12) : win 상태를 기록하는 한 줄
+                    __12__
 
-    answer = 0
-    for i in range(n):
-        # TODO ③ : 어느 방향이든 알면 됨
-        known = sum(__3__ for j in range(n))
-        # TODO ④ : 자신을 제외한 전원
-        if known == __4__:
-            answer += 1
-    return answer
+    # TODO (13) : 정답을 담을 변수
+    answer = __13__
+    # TODO (14)(15) : 꺼내 담을 변수 / 무엇을 순회할까
+    for __14__ in __15__:
+        # TODO (16) : 어느 방향이든 알면 됨
+        known = __16__
+        # TODO (17) : 자신을 제외한 전원
+        if __17__:
+            # TODO (18) : answer 를 누적/갱신하는 한 줄
+            __18__
+    # TODO (19) : 무엇을 반환할까
+    return __19__

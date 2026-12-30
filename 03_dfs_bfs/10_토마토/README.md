@@ -2,6 +2,7 @@
 
 - 출처: [BOJ 7576](https://www.acmicpc.net/problem/7576)
 - 분류: DFS/BFS (깊이/너비 우선 탐색)
+- 난이도: 백준 골드 5
 
 ## 문제 요약
 
