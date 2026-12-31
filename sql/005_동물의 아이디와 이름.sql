@@ -1,0 +1,1 @@
+SELECT * FROM fish_info;

@@ -1,0 +1,4 @@
+use programmers_practice;
+
+SELECT * FROM rest_info;
+SELECT *,  FROM car_rental_company_car;
